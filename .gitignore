@@ -1,0 +1,11 @@
+# vendor firmware and anything binary: never commit these
+*.bin
+*.exe
+*.dmp
+*.zip
+
+# files the scripts write while they run
+*_log.txt
+flash_state.json
+stopped_services.txt
+i2c_id.txt
